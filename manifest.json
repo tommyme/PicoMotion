@@ -1,0 +1,2 @@
+{"id": "PicoMotion", "name": "PicoMotion", "author": "local", "version": "1.2.0", "gameVersion": "1.40.8", "description": "PICO eye, mouth and body tracking for Custom Avatars", "dependsOn": {"OpenXRFeatureManager": "^1.0.1", "BSIPA": "^4.3.6", "CustomAvatar": "^5.4.11", "BeatSaberMarkupLanguage": "^1.12.5"}}
+

@@ -1,0 +1,12 @@
+<vertical spacing='0.7' child-align='MiddleCenter' vertical-fit='PreferredSize'>
+ <text id='face' text='Face' font-size='4' align='Center' color='#65E7DE' />
+ <text id='eyes' text='Eyes / Jaw' font-size='3.5' align='Center' />
+ <text id='body' text='Body' font-size='3.5' align='Center' />
+ <text id='feet' text='Waist / Feet' font-size='3.5' align='Center' />
+ <text id='knees' text='Knees' font-size='3.5' align='Center' />
+ <text id='hint' text='Face settings' font-size='3.6' align='Center' color='#FFD689' />
+ <horizontal spacing='1' child-align='MiddleCenter'>
+  <button text='~first' on-click='primary' pref-width='37' pref-height='8' />
+  <button text='~second' on-click='secondary' pref-width='37' pref-height='8' />
+ </horizontal>
+</vertical>
